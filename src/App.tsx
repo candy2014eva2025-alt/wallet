@@ -6,6 +6,7 @@ import Dashboard from './components/Dashboard';
 import Send from './components/Send';
 import Receive from './components/Receive';
 import Settings from './components/Settings';
+import KYTConsole from './kyt/KYTConsole';
 
 function Router() {
   const { screen } = useWallet();
@@ -25,6 +26,8 @@ function Router() {
       return <Receive />;
     case 'settings':
       return <Settings />;
+    case 'kyt':
+      return <KYTConsole />;
     default:
       return <Welcome />;
   }

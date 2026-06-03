@@ -27,7 +27,8 @@ export type Screen =
   | 'dashboard'
   | 'send'
   | 'receive'
-  | 'settings';
+  | 'settings'
+  | 'kyt';
 
 export interface StoredWallet {
   encryptedMnemonic: string;

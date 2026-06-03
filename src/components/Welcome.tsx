@@ -28,6 +28,16 @@ export default function Welcome() {
         <p className="logo-sub">安全的非托管以太坊钱包</p>
       </div>
 
+      <div style={{ position: 'absolute', top: 16, right: 16 }}>
+        <button
+          className="btn-ghost"
+          style={{ fontSize: 12, padding: '6px 12px', width: 'auto' }}
+          onClick={() => setScreen('kyt')}
+        >
+          KYT 监管控制台 →
+        </button>
+      </div>
+
       {hasWallet ? (
         <form className="card" onSubmit={handleUnlock}>
           <h2 className="card-title">解锁钱包</h2>
